@@ -188,7 +188,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,7 +199,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -212,7 +210,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": true,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -555,8 +552,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -579,99 +576,99 @@
     "bom_export_filename": "../../manufacturing/v2i1/bom/Bill_Of_Materials.csv",
     "bom_fmt_presets": [
       {
-        "name": "Purchasing CSV",
         "field_delimiter": ",",
-        "string_delimiter": "\"",
+        "keep_line_breaks": false,
+        "keep_tabs": false,
+        "name": "Purchasing CSV",
         "ref_delimiter": ",",
         "ref_range_delimiter": "",
-        "keep_tabs": false,
-        "keep_line_breaks": false
+        "string_delimiter": "\""
       }
     ],
     "bom_fmt_settings": {
-      "name": "Purchasing CSV",
       "field_delimiter": ",",
-      "string_delimiter": "\"",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "Purchasing CSV",
       "ref_delimiter": ",",
       "ref_range_delimiter": "",
-      "keep_tabs": false,
-      "keep_line_breaks": false
+      "string_delimiter": "\""
     },
     "bom_presets": [
       {
-        "name": "Purchasing BOM",
+        "exclude_dnp": false,
         "fields_ordered": [
           {
-            "name": "Reference",
+            "group_by": false,
             "label": "Reference",
-            "show": true,
-            "group_by": false
+            "name": "Reference",
+            "show": true
           },
           {
-            "name": "${QUANTITY}",
+            "group_by": false,
             "label": "Qty",
-            "show": true,
-            "group_by": false
+            "name": "${QUANTITY}",
+            "show": true
           },
           {
-            "name": "Value",
+            "group_by": true,
             "label": "Value",
-            "show": true,
-            "group_by": true
+            "name": "Value",
+            "show": true
           },
           {
-            "name": "${DNP}",
+            "group_by": true,
             "label": "DNP",
-            "show": true,
-            "group_by": true
+            "name": "${DNP}",
+            "show": true
           },
           {
-            "name": "Footprint",
+            "group_by": true,
             "label": "Footprint",
-            "show": true,
-            "group_by": true
+            "name": "Footprint",
+            "show": true
           },
           {
-            "name": "Manufacturer",
+            "group_by": true,
             "label": "Manufacturer",
-            "show": true,
-            "group_by": true
+            "name": "Manufacturer",
+            "show": true
           },
           {
-            "name": "Manufacturer_Part_Number",
+            "group_by": true,
             "label": "Manufacturer_Part_Number",
-            "show": true,
-            "group_by": true
+            "name": "Manufacturer_Part_Number",
+            "show": true
           },
           {
-            "name": "Supplier",
+            "group_by": true,
             "label": "Supplier",
-            "show": true,
-            "group_by": true
+            "name": "Supplier",
+            "show": true
           },
           {
-            "name": "Supplier_Part_Number",
+            "group_by": true,
             "label": "Supplier_Part_Number",
-            "show": true,
-            "group_by": true
+            "name": "Supplier_Part_Number",
+            "show": true
           },
           {
-            "name": "Supplier_Link",
+            "group_by": true,
             "label": "Supplier_Link",
-            "show": true,
-            "group_by": true
+            "name": "Supplier_Link",
+            "show": true
           },
           {
-            "name": "Datasheet",
+            "group_by": true,
             "label": "Datasheet",
-            "show": true,
-            "group_by": true
+            "name": "Datasheet",
+            "show": true
           },
           {
-            "name": "Specification",
+            "group_by": true,
             "label": "Specification",
-            "show": true,
-            "group_by": true
+            "name": "Specification",
+            "show": true
           },
           {
             "group_by": false,
@@ -722,87 +719,87 @@
             "show": false
           }
         ],
-        "sort_field": "Reference",
-        "sort_asc": true,
         "filter_string": "",
         "group_symbols": true,
-        "exclude_dnp": false,
-        "include_excluded_from_bom": false
+        "include_excluded_from_bom": false,
+        "name": "Purchasing BOM",
+        "sort_asc": true,
+        "sort_field": "Reference"
       },
       {
-        "name": "Purchasing BOM - fitted only",
+        "exclude_dnp": true,
         "fields_ordered": [
           {
-            "name": "Reference",
+            "group_by": false,
             "label": "Reference",
-            "show": true,
-            "group_by": false
+            "name": "Reference",
+            "show": true
           },
           {
-            "name": "${QUANTITY}",
+            "group_by": false,
             "label": "Qty",
-            "show": true,
-            "group_by": false
+            "name": "${QUANTITY}",
+            "show": true
           },
           {
-            "name": "Value",
+            "group_by": true,
             "label": "Value",
-            "show": true,
-            "group_by": true
+            "name": "Value",
+            "show": true
           },
           {
-            "name": "${DNP}",
+            "group_by": true,
             "label": "DNP",
-            "show": true,
-            "group_by": true
+            "name": "${DNP}",
+            "show": true
           },
           {
-            "name": "Footprint",
+            "group_by": true,
             "label": "Footprint",
-            "show": true,
-            "group_by": true
+            "name": "Footprint",
+            "show": true
           },
           {
-            "name": "Manufacturer",
+            "group_by": true,
             "label": "Manufacturer",
-            "show": true,
-            "group_by": true
+            "name": "Manufacturer",
+            "show": true
           },
           {
-            "name": "Manufacturer_Part_Number",
+            "group_by": true,
             "label": "Manufacturer_Part_Number",
-            "show": true,
-            "group_by": true
+            "name": "Manufacturer_Part_Number",
+            "show": true
           },
           {
-            "name": "Supplier",
+            "group_by": true,
             "label": "Supplier",
-            "show": true,
-            "group_by": true
+            "name": "Supplier",
+            "show": true
           },
           {
-            "name": "Supplier_Part_Number",
+            "group_by": true,
             "label": "Supplier_Part_Number",
-            "show": true,
-            "group_by": true
+            "name": "Supplier_Part_Number",
+            "show": true
           },
           {
-            "name": "Supplier_Link",
+            "group_by": true,
             "label": "Supplier_Link",
-            "show": true,
-            "group_by": true
+            "name": "Supplier_Link",
+            "show": true
           },
           {
-            "name": "Datasheet",
+            "group_by": true,
             "label": "Datasheet",
-            "show": true,
-            "group_by": true
+            "name": "Datasheet",
+            "show": true
           },
           {
-            "name": "Specification",
+            "group_by": true,
             "label": "Specification",
-            "show": true,
-            "group_by": true
+            "name": "Specification",
+            "show": true
           },
           {
             "group_by": false,
@@ -853,88 +850,88 @@
             "show": false
           }
         ],
-        "sort_field": "Reference",
-        "sort_asc": true,
         "filter_string": "",
         "group_symbols": true,
-        "exclude_dnp": true,
-        "include_excluded_from_bom": false
+        "include_excluded_from_bom": false,
+        "name": "Purchasing BOM - fitted only",
+        "sort_asc": true,
+        "sort_field": "Reference"
       }
     ],
     "bom_settings": {
-      "name": "Purchasing BOM",
+      "exclude_dnp": false,
       "fields_ordered": [
         {
-          "name": "Reference",
+          "group_by": false,
           "label": "Reference",
-          "show": true,
-          "group_by": false
+          "name": "Reference",
+          "show": true
         },
         {
-          "name": "${QUANTITY}",
+          "group_by": false,
           "label": "Qty",
-          "show": true,
-          "group_by": false
+          "name": "${QUANTITY}",
+          "show": true
         },
         {
-          "name": "Value",
+          "group_by": true,
           "label": "Value",
-          "show": true,
-          "group_by": true
+          "name": "Value",
+          "show": true
         },
         {
-          "name": "${DNP}",
+          "group_by": true,
           "label": "DNP",
-          "show": true,
-          "group_by": true
+          "name": "${DNP}",
+          "show": true
         },
         {
-          "name": "Footprint",
+          "group_by": true,
           "label": "Footprint",
-          "show": true,
-          "group_by": true
+          "name": "Footprint",
+          "show": true
         },
         {
-          "name": "Manufacturer",
+          "group_by": true,
           "label": "Manufacturer",
-          "show": true,
-          "group_by": true
+          "name": "Manufacturer",
+          "show": true
         },
         {
-          "name": "Manufacturer_Part_Number",
+          "group_by": true,
           "label": "Manufacturer_Part_Number",
-          "show": true,
-          "group_by": true
+          "name": "Manufacturer_Part_Number",
+          "show": true
         },
         {
-          "name": "Supplier",
+          "group_by": true,
           "label": "Supplier",
-          "show": true,
-          "group_by": true
+          "name": "Supplier",
+          "show": true
         },
         {
-          "name": "Supplier_Part_Number",
+          "group_by": true,
           "label": "Supplier_Part_Number",
-          "show": true,
-          "group_by": true
+          "name": "Supplier_Part_Number",
+          "show": true
         },
         {
-          "name": "Supplier_Link",
+          "group_by": true,
           "label": "Supplier_Link",
-          "show": true,
-          "group_by": true
+          "name": "Supplier_Link",
+          "show": true
         },
         {
-          "name": "Datasheet",
+          "group_by": true,
           "label": "Datasheet",
-          "show": true,
-          "group_by": true
+          "name": "Datasheet",
+          "show": true
         },
         {
-          "name": "Specification",
+          "group_by": true,
           "label": "Specification",
-          "show": true,
-          "group_by": true
+          "name": "Specification",
+          "show": true
         },
         {
           "group_by": false,
@@ -985,12 +982,12 @@
           "show": false
         }
       ],
-      "sort_field": "Reference",
-      "sort_asc": true,
       "filter_string": "",
       "group_symbols": true,
-      "exclude_dnp": false,
-      "include_excluded_from_bom": false
+      "include_excluded_from_bom": false,
+      "name": "Purchasing BOM",
+      "sort_asc": true,
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -1002,33 +999,33 @@
       "field_names": [
         {
           "name": "Manufacturer",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Manufacturer_Part_Number",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Supplier",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Supplier_Part_Number",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         },
         {
           "name": "Supplier_Link",
-          "visible": false,
-          "url": true
+          "url": true,
+          "visible": false
         },
         {
           "name": "Specification",
-          "visible": false,
-          "url": false
+          "url": false,
+          "visible": false
         }
       ],
       "hop_over_size_choice": 2,
@@ -1064,7 +1061,7 @@
         "uuid": "8490be50-b18a-48d4-8e55-16485d59eace"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR1-74,BT1,C1-30,D1-12,FB1,H1-4,J1-8,JP1,L1,Q1-4,R1-21,SW1,U1-8,Y1",
+    "used_designators": "R1-21,#FLG1-4,J1-8,#PWR1-74,BT1,D1-12,C1-30,FB1,H1-4,JP1,L1,Q1-4,SW1,U1-8,Y1",
     "variants": []
   },
   "sheets": [
