@@ -18723,7 +18723,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1c6af07abaa9451a8a7a76981760389d.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/ddd21924ed7bcbaafb0a1387080af684.pdf"
 			(at 220.98 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -18745,7 +18745,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1555C1H100JA01D"
+		(property "Manufacturer_Part_Number" "FCC0402N100J500AT"
 			(at 220.98 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -18789,7 +18789,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "FOJAN"
 			(at 220.98 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -18800,7 +18800,7 @@
 				)
 			)
 		)
-		(property "Supplier" "Mouser"
+		(property "Supplier" "LCSC"
 			(at 220.98 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -18811,7 +18811,7 @@
 				)
 			)
 		)
-		(property "Supplier_Part_Number" "81-GRM1555C1H100JA1D"
+		(property "Supplier_Part_Number" "C5137557"
 			(at 220.98 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -18822,7 +18822,7 @@
 				)
 			)
 		)
-		(property "Supplier_Link" "https://my.mouser.com/ProductDetail/Murata-Electronics/GRM1555C1H100JA01D?qs=to8XolpOzrNUIL4CZ%252BkORA%3D%3D"
+		(property "Supplier_Link" "https://www.lcsc.com/product-detail/C5137557.html"
 			(at 220.98 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -26491,7 +26491,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DS3232M"
+		(property "Value" "DS3231MZ+TRL"
 			(at 334.8833 198.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26513,7 +26513,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/DS3232M.pdf"
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/DS3231M.pdf"
 			(at 339.598 181.61 0)
 			(hide yes)
 			(show_name no)
@@ -26524,7 +26524,7 @@
 				)
 			)
 		)
-		(property "Description" "±5ppm, I2C Real-Time Clock with SRAM SOIC-8"
+		(property "Description" "±5ppm, I2C Real-Time Clock, SOIC-8"
 			(at 332.74 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -26535,7 +26535,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "DS3232MZ+"
+		(property "Manufacturer_Part_Number" "DS3231MZ+TRL"
 			(at 332.74 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -26601,7 +26601,7 @@
 				)
 			)
 		)
-		(property "Supplier_Part_Number" "C1520452"
+		(property "Supplier_Part_Number" "C107410"
 			(at 332.74 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -26612,7 +26612,7 @@
 				)
 			)
 		)
-		(property "Supplier_Link" "https://www.lcsc.com/product-detail/C1520452.html"
+		(property "Supplier_Link" "https://www.lcsc.com/product-detail/C107410.html"
 			(at 332.74 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -26623,7 +26623,7 @@
 				)
 			)
 		)
-		(property "Specification" "RTC DS3232M с интегрированным резонатором"
+		(property "Specification" "RTC DS3231M с интегрированным MEMS-резонатором; без SRAM; SOIC-8"
 			(at 332.74 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -31722,7 +31722,7 @@
 				)
 			)
 		)
-		(property "Supplier" "Mouser"
+		(property "Supplier" "LCSC"
 			(at 384.81 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -31733,7 +31733,7 @@
 				)
 			)
 		)
-		(property "Supplier_Part_Number" "710-629105150521"
+		(property "Supplier_Part_Number" "C2894326"
 			(at 384.81 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -31744,7 +31744,7 @@
 				)
 			)
 		)
-		(property "Supplier_Link" "https://www.mouser.com/en/ProductDetail/Wurth-Elektronik/629105150521?qs=a9WhcLg8qCzXiH7kZP8GRQ%3D%3D"
+		(property "Supplier_Link" "https://www.lcsc.com/product-detail/C2894326.html"
 			(at 384.81 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -33105,7 +33105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1c6af07abaa9451a8a7a76981760389d.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/ddd21924ed7bcbaafb0a1387080af684.pdf"
 			(at 200.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -33127,7 +33127,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "GRM1555C1H100JA01D"
+		(property "Manufacturer_Part_Number" "FCC0402N100J500AT"
 			(at 200.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -33171,7 +33171,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Murata Electronics"
+		(property "Manufacturer" "FOJAN"
 			(at 200.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -33182,7 +33182,7 @@
 				)
 			)
 		)
-		(property "Supplier" "Mouser"
+		(property "Supplier" "LCSC"
 			(at 200.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -33193,7 +33193,7 @@
 				)
 			)
 		)
-		(property "Supplier_Part_Number" "81-GRM1555C1H100JA1D"
+		(property "Supplier_Part_Number" "C5137557"
 			(at 200.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -33204,7 +33204,7 @@
 				)
 			)
 		)
-		(property "Supplier_Link" "https://my.mouser.com/ProductDetail/Murata-Electronics/GRM1555C1H100JA01D?qs=to8XolpOzrNUIL4CZ%252BkORA%3D%3D"
+		(property "Supplier_Link" "https://www.lcsc.com/product-detail/C5137557.html"
 			(at 200.66 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -33601,7 +33601,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "3034"
+		(property "Manufacturer_Part_Number" "3034TR"
 			(at 119.38 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -33656,7 +33656,7 @@
 				)
 			)
 		)
-		(property "Supplier" "Mouser"
+		(property "Supplier" "LCSC"
 			(at 119.38 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -33667,7 +33667,7 @@
 				)
 			)
 		)
-		(property "Supplier_Part_Number" "534-3034"
+		(property "Supplier_Part_Number" "C5213768"
 			(at 119.38 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -33678,7 +33678,7 @@
 				)
 			)
 		)
-		(property "Supplier_Link" "https://www.mouser.com/en/ProductDetail/Keystone-Electronics/3034?qs=LDXARy4xNQtGYr6pIAv90A%3D%3D"
+		(property "Supplier_Link" "https://www.lcsc.com/product-detail/C5213768.html"
 			(at 119.38 130.81 0)
 			(hide yes)
 			(show_name no)

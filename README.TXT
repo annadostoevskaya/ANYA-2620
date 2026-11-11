@@ -18,6 +18,18 @@ format Purchasing CSV → Export. Путь вывода уже настроен.
 Preset Purchasing BOM - fitted only исключает DNP (C1,C6,C18).
 Редактировать закупочные данные через Tools → Edit Symbol Fields…
 
+Экспорт для JLCPCB из редактора платы
+
+Tools → External Plugins → Export JLCPCB BOM + CPL (или кнопка JLC).
+Перед экспортом сохранить схему. BOM берётся из схемы, CPL — из открытой платы.
+Готовые файлы: manufacturing/v2i1/bom/JLCPCB_BOM.csv и
+manufacturing/v2i1/cpl/JLCPCB_CPL.csv. Оба содержат одинаковый набор
+устанавливаемых компонентов, без DNP, отверстий и паяной перемычки.
+Артикулы других поставщиков не подставляются вместо LCSC.
+Установка, источники данных и правила отбора: tools/kicad_jlcpcb_export/README.md.
+Штатный Component Placement KiCad сохраняет универсальные заголовки;
+для JLCPCB использовать отдельную команду выше.
+
 Структура
 
 hardware/

@@ -1,0 +1,4 @@
+{
+  "bom_output": "../../manufacturing/v2i1/bom/JLCPCB_BOM.csv",
+  "cpl_output": "../../manufacturing/v2i1/cpl/JLCPCB_CPL.csv"
+}
